@@ -1,0 +1,132 @@
+{
+  "C:/Users/eduma/Downloads/viral-product-page-main/src/styles.css": {
+    "file": "assets/styles-Bf8nP6IJ.css",
+    "src": "C:/Users/eduma/Downloads/viral-product-page-main/src/styles.css"
+  },
+  "_chevron-left-BHqDRktS.js": {
+    "file": "assets/chevron-left-BHqDRktS.js",
+    "name": "chevron-left",
+    "imports": [
+      "_worker-entry-DwhLoU3s.js"
+    ]
+  },
+  "_router-BFnM1Erp.js": {
+    "file": "assets/router-BFnM1Erp.js",
+    "name": "router",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-DwhLoU3s.js"
+    ],
+    "dynamicImports": [
+      "src/routes/checkout.tsx?tsr-split=component",
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/styles-Bf8nP6IJ.css"
+    ]
+  },
+  "_worker-entry-DwhLoU3s.js": {
+    "file": "assets/worker-entry-DwhLoU3s.js",
+    "name": "worker-entry",
+    "dynamicImports": [
+      "tanstack-start-manifest:v",
+      "_router-BFnM1Erp.js",
+      "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts"
+    ]
+  },
+  "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts": {
+    "file": "assets/start-HYkvq4Ni.js",
+    "name": "start",
+    "src": "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
+    "isDynamicEntry": true
+  },
+  "src/assets/helmet-1.png": {
+    "file": "assets/helmet-1-QzQmHQWQ.png",
+    "src": "src/assets/helmet-1.png"
+  },
+  "src/assets/helmet-10.png": {
+    "file": "assets/helmet-10-CXWkpjMo.png",
+    "src": "src/assets/helmet-10.png"
+  },
+  "src/assets/helmet-2.png": {
+    "file": "assets/helmet-2-zoGs8Rl1.png",
+    "src": "src/assets/helmet-2.png"
+  },
+  "src/assets/helmet-3.png": {
+    "file": "assets/helmet-3-Cz3I56N2.png",
+    "src": "src/assets/helmet-3.png"
+  },
+  "src/assets/helmet-4.png": {
+    "file": "assets/helmet-4-BcDkTECm.png",
+    "src": "src/assets/helmet-4.png"
+  },
+  "src/assets/helmet-5.png": {
+    "file": "assets/helmet-5-J5i3H10j.png",
+    "src": "src/assets/helmet-5.png"
+  },
+  "src/assets/helmet-6.png": {
+    "file": "assets/helmet-6-BNgYw0Yr.png",
+    "src": "src/assets/helmet-6.png"
+  },
+  "src/assets/helmet-7.png": {
+    "file": "assets/helmet-7-DEcQdMIt.png",
+    "src": "src/assets/helmet-7.png"
+  },
+  "src/assets/helmet-8.png": {
+    "file": "assets/helmet-8-C4Zd88Dm.png",
+    "src": "src/assets/helmet-8.png"
+  },
+  "src/assets/helmet-9.png": {
+    "file": "assets/helmet-9-C0iWm7M1.png",
+    "src": "src/assets/helmet-9.png"
+  },
+  "src/routes/checkout.tsx?tsr-split=component": {
+    "file": "assets/checkout-DSzggAO5.js",
+    "name": "checkout",
+    "src": "src/routes/checkout.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-DwhLoU3s.js",
+      "_chevron-left-BHqDRktS.js",
+      "_router-BFnM1Erp.js"
+    ]
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/index-Bmz2HERF.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-DwhLoU3s.js",
+      "_chevron-left-BHqDRktS.js",
+      "_router-BFnM1Erp.js"
+    ],
+    "assets": [
+      "assets/helmet-1-QzQmHQWQ.png",
+      "assets/helmet-2-zoGs8Rl1.png",
+      "assets/helmet-3-Cz3I56N2.png",
+      "assets/helmet-4-BcDkTECm.png",
+      "assets/helmet-5-J5i3H10j.png",
+      "assets/helmet-6-BNgYw0Yr.png",
+      "assets/helmet-7-DEcQdMIt.png",
+      "assets/helmet-8-C4Zd88Dm.png",
+      "assets/helmet-9-C0iWm7M1.png",
+      "assets/helmet-10-CXWkpjMo.png"
+    ]
+  },
+  "tanstack-start-manifest:v": {
+    "file": "assets/_tanstack-start-manifest_v-CagTC46U.js",
+    "name": "_tanstack-start-manifest_v",
+    "src": "tanstack-start-manifest:v",
+    "isDynamicEntry": true
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_worker-entry-DwhLoU3s.js"
+    ]
+  }
+}
